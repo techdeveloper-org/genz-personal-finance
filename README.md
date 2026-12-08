@@ -14,7 +14,7 @@ Finance advice that assumes gig income, variable months and no mortgage — for 
 
 ## The problem
 
-Finance advice that assumes gig income, variable months and no mortgage — for readers in their twenties in India and abroad.
+Personal finance content assumes a salary, a mortgage and a 30-year horizon. Gen Z income is irregular, platform-based and often global, and the standard advice does not map.
 
 The long version — demand evidence, buyer, competitive read, unit economics, moat and go-to-market — is in [`PLAYBOOK.md`](PLAYBOOK.md).
 
