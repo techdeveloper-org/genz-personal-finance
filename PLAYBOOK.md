@@ -10,7 +10,7 @@
 | **Production effort** | 80–110 founder-hours **[A]** |
 | **Status** | Deferred. Real gap, wrong author — this title is bought on voice, not information |
 
-> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#2-evidence-legend-read-this-before-trusting-any-number).
+> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](README.md.
 
 ---
 
@@ -127,7 +127,7 @@ Otherwise this stays documented.
 
 ## 7. The transferable lesson
 
-This entry is the portfolio's clearest illustration of the [selection rubric's](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#4-selection-rubric--how-the-ranking-was-built) dimension 3.
+This entry is the portfolio's clearest illustration of the [selection rubric's](README.md dimension 3.
 
 **A niche where the scarce ingredient is *lived credibility* cannot be served by an AI production pipeline, no matter how large the gap is.** The pipeline compresses research, structuring, verification and translation. It does not manufacture the right to be heard.
 
@@ -135,4 +135,4 @@ Gut health ([10](10-gut-health-sleep-protocols.md)) and menopause ([12](12-menop
 
 ---
 
-*Related: [Playbook README](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md) · [05 — NPS / Vernacular Finance](05-vernacular-personal-finance-nps.md) · [10 — Gut Health & Sleep](10-gut-health-sleep-protocols.md)*
+*Related: [Playbook README](README.md · [05 — NPS / Vernacular Finance](05-vernacular-personal-finance-nps.md) · [10 — Gut Health & Sleep](10-gut-health-sleep-protocols.md)*
